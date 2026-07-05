@@ -1,0 +1,15 @@
+<svg viewBox="0 0 1200 120" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">
+<defs>
+  <linearGradient id="cvc" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#22D3EE"/><stop offset="0.5" stop-color="#6366F1"/><stop offset="1" stop-color="#8B5CF6"/>
+  </linearGradient>
+  <linearGradient id="panelc" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#0A0D16"/><stop offset="1" stop-color="#05060B"/>
+  </linearGradient>
+  <radialGradient id="glowc" cx="0.5" cy="0" r="0.9">
+    <stop offset="0" stop-color="#6366F1" stop-opacity="0.20"/><stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
+  </radialGradient>
+  
+</defs>
+<rect x="1" y="1" width="1198" height="118" rx="22" fill="url(#panelc)" stroke="#1E2637" stroke-width="1.5"/>
+<rect x="1" y="1" width="1198" height="118" rx="22" fill="url(#glowc)"/><text x="600" y="60" text-anchor="middle" fill="#E6EDF3" font-size="30" font-weight="800" letter-spacing="7">LET'S CONNECT</text><rect x="554" y="74" width="92" height="3.5" rx="1.75" fill="url(#cvc)"/><text x="600" y="102" text-anchor="middle" fill="#9AA7BD" font-size="14.5" letter-spacing="1">Open to research collaborations, internships &amp; hackathons</text></svg>

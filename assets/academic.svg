@@ -1,0 +1,15 @@
+<svg viewBox="0 0 1200 300" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">
+<defs>
+  <linearGradient id="cva" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#22D3EE"/><stop offset="0.5" stop-color="#6366F1"/><stop offset="1" stop-color="#8B5CF6"/>
+  </linearGradient>
+  <linearGradient id="panela" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#0A0D16"/><stop offset="1" stop-color="#05060B"/>
+  </linearGradient>
+  <radialGradient id="glowa" cx="0.5" cy="0" r="0.9">
+    <stop offset="0" stop-color="#6366F1" stop-opacity="0.20"/><stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
+  </radialGradient>
+  
+</defs>
+<rect x="1" y="1" width="1198" height="298" rx="22" fill="url(#panela)" stroke="#1E2637" stroke-width="1.5"/>
+<rect x="1" y="1" width="1198" height="298" rx="22" fill="url(#glowa)"/><text x="600" y="66" text-anchor="middle" fill="#E6EDF3" font-size="30" font-weight="800" letter-spacing="7">ACADEMIC JOURNEY</text><rect x="554" y="80" width="92" height="3.5" rx="1.75" fill="url(#cva)"/><rect x="60.0" y="108" width="520" height="150" rx="16" fill="#0C1018" stroke="#1E2637"/><rect x="60.0" y="108" width="6" height="150" rx="3" fill="#22D3EE"/><rect x="90.0" y="150" width="66" height="66" rx="16" fill="#22D3EE" fill-opacity="0.10" stroke="#22D3EE" stroke-opacity="0.35"/><g stroke="#22D3EE" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M105.0,181 L123.0,173 L141.0,181 L123.0,189 Z" fill="#22D3EE" fill-opacity="0.15"/><path d="M112.0,184 L112.0,192 Q123.0,198 134.0,192 L134.0,184"/><line x1="141.0" y1="181" x2="141.0" y2="191"/></g><text x="180.0" y="160" fill="#E6EDF3" font-size="23" font-weight="800" letter-spacing="0.5">ABV-IIITM GWALIOR</text><text x="180.0" y="190" fill="#22D3EE" font-size="14.5" font-weight="700" letter-spacing="2.5">INTEGRATED M.TECH</text><text x="180.0" y="220" fill="#9AA7BD" font-size="14.5">Information Technology  ·  2023–28</text><rect x="620.0" y="108" width="520" height="150" rx="16" fill="#0C1018" stroke="#1E2637"/><rect x="620.0" y="108" width="6" height="150" rx="3" fill="#8B5CF6"/><rect x="650.0" y="150" width="66" height="66" rx="16" fill="#8B5CF6" fill-opacity="0.10" stroke="#8B5CF6" stroke-opacity="0.35"/><g stroke="#8B5CF6" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M665.0,181 L683.0,173 L701.0,181 L683.0,189 Z" fill="#8B5CF6" fill-opacity="0.15"/><path d="M672.0,184 L672.0,192 Q683.0,198 694.0,192 L694.0,184"/><line x1="701.0" y1="181" x2="701.0" y2="191"/></g><text x="740.0" y="160" fill="#E6EDF3" font-size="23" font-weight="800" letter-spacing="0.5">RESEARCH TRACK</text><text x="740.0" y="190" fill="#8B5CF6" font-size="14.5" font-weight="700" letter-spacing="2.5">TRUSTWORTHY &amp; MULTIMODAL AI</text><text x="740.0" y="220" fill="#9AA7BD" font-size="14.5">Medical VLMs  ·  Geospatial ML  ·  Conformal</text></svg>
